@@ -15,6 +15,18 @@ A turn-based grid roguelite built with the [Gorgon](https://github.com/darkgazeo
 | M / N | Mute all / toggle music |
 | Esc | Quit |
 
+## Linux download
+
+Get `Shard-Warden-1.0.0-linux-x86_64.tar.gz` from the [releases page](https://github.com/Efendiminati/shard-warden/releases), then:
+
+```bash
+tar xzf Shard-Warden-1.0.0-linux-x86_64.tar.gz
+cd Shard-Warden-1.0.0-linux-x86_64
+./ShardWarden
+```
+
+Needs glibc 2.39 or newer (Ubuntu 24.04, Debian 13, Fedora 40), a Vulkan driver, X11 or XWayland, and PulseAudio or PipeWire. The packages to install are listed in the `README.txt` inside the archive.
+
 ## Building
 
 The engine is not part of this repo. You need a built or installed Gorgon (`find_package(Gorgon REQUIRED)`) and a C++17 compiler.
@@ -27,3 +39,10 @@ cmake --build build --config Release
 ```
 
 The executable is written to `Bin/`. `ShardWarden --selftest` runs the game logic tests.
+
+On Ubuntu 24.04 the distro has no CMake config for FLAC and Ogg, which Gorgon's package asks for. Empty files are enough:
+
+```bash
+mkdir -p ~/gorgon-stubs && touch ~/gorgon-stubs/{FLACConfig,OggConfig}.cmake
+cmake -B build -DCMAKE_BUILD_TYPE=Release -DFLAC_DIR=$HOME/gorgon-stubs -DOgg_DIR=$HOME/gorgon-stubs
+```
