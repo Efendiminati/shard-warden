@@ -1,0 +1,18 @@
+# Build outputs
+build/
+Bin/
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+
+# Agent files
+.agent-lock
+graphify-out/
+
+# IDE / CMake
+.vs/
+.vscode/
+CMakeUserPresets.json
+compile_commands.json
