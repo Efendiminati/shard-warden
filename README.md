@@ -1,6 +1,6 @@
 # Shard Warden
 
-A turn-based grid roguelite built with the [Gorgon](https://github.com/Efendiminati/Gorgon) C++ framework. The world moves one turn each time you do. Bump enemies to attack: lethal hits pierce through and shatter them, non-lethal hits bounce you back. All sound effects and music are generated in code.
+A turn-based grid roguelite built with the [Gorgon](https://github.com/darkgazeorg/Gorgon) C++ framework. The world moves one turn each time you do. Bump enemies to attack: lethal hits pierce through and shatter them, non-lethal hits bounce you back. All sound effects and music are generated in code.
 
 ## Controls
 

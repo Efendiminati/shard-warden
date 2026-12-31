@@ -213,7 +213,7 @@ float GameScene::viewTilesH() const {
     return std::max(6.f, (sz.Height - HUD_H) / TILE_PX);
 }
 
-void GameScene::KeyEvent(Input::Key key, float state) {
+void GameScene::keyevent(Input::Key key, float state) {
     using namespace Input::Keyboard;
     if(state < 0.5f) return;
     if(key == Keycodes::Escape) { parent->Quit(); return; }
