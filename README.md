@@ -15,6 +15,10 @@ A turn-based grid roguelite built with the [Gorgon](https://github.com/darkgazeo
 | M / N | Mute all / toggle music |
 | Esc | Quit |
 
+## Windows download
+
+Get `Shard-Warden-1.0.0-windows-x86_64.zip` from the [releases page](https://github.com/Efendiminati/shard-warden/releases), unzip it and run `ShardWarden.exe`. Needs 64-bit Windows 10 or 11 and a graphics driver with Vulkan support. The file is not code-signed, so SmartScreen may show a warning on first start.
+
 ## Linux download
 
 Get `Shard-Warden-1.0.0-linux-x86_64.tar.gz` from the [releases page](https://github.com/Efendiminati/shard-warden/releases), then:
